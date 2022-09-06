@@ -1,5 +1,10 @@
 Hans has a variety of commands. All built with `SlashCommandBuilder` 
 
+### 🛡 Moderation
+#### `/moderation`
+- **purge {n}** : Purge an `n` amount of messaged, max 100 and not older than 15 days (Discord API limit) 
+
+
 ### 🎲 Random & Fun
 #### `/about`
 Returns @user information
