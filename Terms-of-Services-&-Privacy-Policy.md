@@ -6,25 +6,25 @@ These Terms apply to your use of the Service, Hans Bot (as that term is defined 
 
 If you do not agree to these Terms, you are not authorized to access and use the Service, and you must immediately stop doing so.
 
-**Changes**
+**Changes**   
 We may change these Terms at any time by notifying you of the change by email or by posting a notice on the Website. Unless stated otherwise, any change takes effect from the date set out in the notice. You are responsible for ensuring you are familiar with the latest Terms. By continuing to access and use the Service from the date on which the Terms are changed, you agree to be bound by the changed Terms.
 
 
-**Accessing server messages**
+**Accessing server messages**   
 Hans will read guild messages for old command format (as:`!commandName` until full migration) and for moderation purposes (scanning user's message for links and removing those if the functionality is activated).
 
-**Storing user data**
+**Storing user data**   
 No message content or user data (name, email, avatar, etc..) is stored outside Discord, ex: external DataBase.
 
-**Security**
+**Security**   
 We care about the security of our users. While we work to protect the security of your content and account, we cannot 100% guarantee that unauthorized third parties will not be able to exploit some errors (if any). Please keep your password secure. Please notify us immediately of any compromise or unauthorized use of your account.
 
-**Right of withdrawal**
+**Right of withdrawal**   
 Unless exceptions apply, the User may be eligible to withdraw. Simply Kick the bot from your Guild, since we're not storing any information, no other steps are required.
 
-**Disclaimers**
+**Disclaimers**   
 The Products and all included content are provided on an "as is" basis without warranty of any kind, whether express or implied. . Hans takes no responsibility and assumes no liability for any User Content that you or any other user or third party posts or transmits using our Products. You understand and agree that you may be exposed to User Content that is inaccurate, objectionable, inappropriate for children, or otherwise unsuited to your purpose. Unfortunately, people post bad stuff on user-generated content with bots like Hans. We take that kind of thing seriously but you still might run into it before we have a chance to take it down. If you see bad stuff, please report it to us.
 
-**Discord Terms**
+**Discord Terms**   
 Discord’s terms of service are available at https://discordapp.com/terms, as amended from time to time by Discord (Discord TOS); and the collection, use, and disclosure of all information made available by the End User in
 accordance with the Discord Developer Terms, Discord TOS and Discord’s privacy policy available at https://discordapp.com/privacy (Discord Privacy Policy).
