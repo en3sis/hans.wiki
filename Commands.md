@@ -18,6 +18,10 @@ Moks a given text, converting it to the famous Sponge-Bob meme format.
 #### `/weather`
 Returns the weather status based on a City
 
+#### `/reddit`
+- **subscribe**: `subreddit  channel`  Allows you to subscribe to a given r/subreddit and send the latest post to a specific channel id.
+- **unsubscribe**: `subreddit`  Removes your guild from the subscription system.
+
 ---
 ### 🤖 Bot related
 ####  `/invite`
