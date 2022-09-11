@@ -18,10 +18,10 @@ Enable a channel to show an embed for user join/leave activity.
 ---
 ### 🧰 Utility
 #### `threads`
-Allows you to automatically create threads in specific channels. When a user writes a message, an automatic thread is created. This is specially useful if you're looking at keeping channels clean and on-topic. 
+`add, remove`: Allows you to automatically create threads in specific channels. When a user writes a message, an automatic thread is created. This is specially useful if you're looking at keeping channels clean and on-topic. 
 
 #### `reddit`
-It will scan a given subreddit for the latest post, then, check all the guilds subscribed to that subreddit and notify in a specific channel. 
+`subscribe, unsubscribe`: It will scan a given subreddit for the latest post, then, check all the guilds subscribed to that subreddit and notify in a specific channel. 
 
 
 
