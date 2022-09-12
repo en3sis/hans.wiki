@@ -3,6 +3,7 @@ Hans has a variety of commands. All built with `SlashCommandBuilder`
 ### 🛡 Moderation
 #### `/moderation`
 - **purge {n}** : Purge an `n` amount of messaged, max 100 and not older than 15 days (Discord API limit) 
+- **sentiment** : Allows to enable/disable the plugin and send Hans's report to a specific channel.
 
 
 ### 🎲 Random & Fun
