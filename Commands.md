@@ -20,8 +20,13 @@ Moks a given text, converting it to the famous Sponge-Bob meme format.
 Returns the weather status based on a City
 
 #### `/reddit`
-- **subscribe**: `subreddit  channel`  Allows you to subscribe to a given r/subreddit and send the latest post to a specific channel id.
+- **subscribe**: `{subreddit}  {channel}`  Allows you to subscribe to a given r/subreddit and send the latest post to a specific channel id.
 - **unsubscribe**: `subreddit`  Removes your guild from the subscription system.
+
+#### `/threads`
+- **add**: `{channel} {title?} {response?}` Adds a channel to the Threads plugins, for each message, a thread will be automatically created with a custom title and custom response (if set, those are optional)
+- **remove**: `channel`  Disables the thread functionality
+
 
 ---
 ### 🤖 Bot related
