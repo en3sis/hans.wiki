@@ -16,8 +16,16 @@ You can manage all plugins using the /plugins command. This command provides man
 | threads              | server        | Allows for the automatic creation of threads in a specific channel.                           |
 
 
+### /plugin toggle
+> 🗒️ This will enable/disable the plugin for your server.   
+
+💬 Arguments:
+-  `plugin_name` -> The name of the plugin.
+-  `plugin_toggle` -> True for enable, False to disable.
+
 ### /plugin threads
-Arguments:
+
+💬 Arguments:
 -  `thread_channel` -> Select the channel you want to act as automatic threads.
 -  `toggle` -> Optional, you can use it to disable the functionality in the future, enable per default
 -  `thread_title` -> Optional, it will set a custom title to every thread.
@@ -25,13 +33,16 @@ Arguments:
 
 
 ### /plugin server_activity
-Arguments:
+💬 Arguments:
 -  `server_activity_channel` -> Select the channel where you want the notification of members joining/leaving the server.
 
 
 ### /plugin chatgpt
-Arguments:
--  `api_key` -> Select the channel where you want the notification of members joining/leaving the server.
+> 🗒️  The `/ask` command is only enabled for `premium` guilds since it has a cost to run. You can set up your own key/organization and use it inside your server.  
+
+💬 Arguments:
+-  `api_key` -> Your OpenAI API Key.
+-  `api_key` -> Your OpenAI Organization ID.
 
 
 
@@ -50,9 +61,12 @@ Arguments:
 Moks a given text, converting it to the famous Sponge-Bob meme format.  
 
 ---
-### 🧰 Utility
+### 🧰 Utility & Productivity
 #### `/weather`
 Returns the weather status based on a City
+
+#### `/ask`
+ChatGPT model `3.5-turbo` interaction 
 
 ---
 ### 🤖 Bot related
