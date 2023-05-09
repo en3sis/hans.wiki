@@ -1,5 +1,8 @@
 Hans has a variety of commands & plug-ins. All are built with `SlashCommandBuilder`.
 
+Legend:
+- 🔒 | Data in our DataBase is being encrypted with `aes-256-cbc`
+
 ## Plugins
 By default, plugins are enabled for the owner with admin privileges. However, you can allow other roles, such as Moderators, to use them by going to `Server Settings -> Integrations -> Hans` and, selecting the specific command you want to change.
 
@@ -41,12 +44,8 @@ You can manage all plugins using the /plugins command. This command provides man
 > 🗒️  The `/ask` command is only enabled for `premium` guilds since it has a cost to run. You can set up your own key/organization and use it inside your server.  
 
 💬 Arguments:
--  `api_key` -> Your OpenAI API Key.
--  `api_key` -> Your OpenAI Organization ID.
-
-
-
-
+-  `api_key` -> Your OpenAI API Key | 🔒 
+-  `api_key` -> Your OpenAI Organization ID | 🔒 
 
 
 ## Commands
