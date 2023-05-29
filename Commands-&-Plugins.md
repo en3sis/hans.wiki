@@ -41,7 +41,7 @@ You can manage all plugins using the /plugins command. This command provides man
 
 
 ### /plugin chatgpt
-> 🗒️  The `/ask` command is only enabled for `premium` guilds since it has a cost to run. You can set up your own key/organization and use it inside your server.  
+> 🗒️  The `/ask` is limited to 100 commands per day, per guild, and resets at 00:00. You can set up your own key/organization and use it inside your server.  
 
 💬 Arguments:
 -  `api_key` -> Your OpenAI API Key | 🔒 
