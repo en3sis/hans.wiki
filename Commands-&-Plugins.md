@@ -70,6 +70,14 @@ Returns the weather status based on a City
 #### `/ask`
 ChatGPT model `3.5-turbo` interaction 
 
+#### `/tools summarize`
+Summarize long text to a maximum of 100 words
+
+#### `/tools message` 💬 WIP still.
+Summarize a long discord message to a maximum of 100 words
+
+
+
 ---
 ### 🤖 Bot related
 ####  `/invite`
