@@ -67,15 +67,11 @@ Returns information about the user's profile
 #### `/weather`
 Returns the weather status based on a City
 
+#### `/timezone`
+Allows you to set your current TZ and see the difference with another user (if they have it setup) 
+
 #### `/ask`
 ChatGPT model `3.5-turbo` interaction 
-
-#### `/tools summarize`
-Summarize long text to a maximum of 100 words
-
-#### `/tools message` 💬 WIP still.
-Summarize a long discord message to a maximum of 100 words
-
 
 
 ---
@@ -92,4 +88,11 @@ Returns support server, link to GitHub repository for issues and features reques
 
 #### `sentimentAnalysis`
 It will analyze a message for sentiment using the `sentiment` lib. This is especially useful in large communities with many channels and your moderators cannot be everywhere. Having those messages with negative sentiments in a specific channel could help.
+
+#### `/tools summarize`
+Summarize long text to a maximum of 100 words
+
+#### `/tools message` 💬 WIP still.
+Summarize a long discord message to a maximum of 100 words
+
 
