@@ -68,7 +68,7 @@ Returns information about the user's profile
 Returns the weather status based on a City
 
 #### `/timezone`
-Allows you to set your current TZ and see the difference with another user (if they have it setup) 
+Facilitates international coordination on your Discord server. By setting and comparing time zones, members plan activities, and meetings, or just check in at convenient times. Ideal for global communities and teams.
 
 #### `/ask`
 ChatGPT model `3.5-turbo` interaction 
