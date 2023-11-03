@@ -70,6 +70,9 @@ Returns the weather status based on a City
 #### `/timezone`
 Facilitates international coordination on your Discord server. By setting and comparing time zones, members plan activities, and meetings, or just check in at convenient times. Ideal for global communities and teams.
 
+#### `/events`
+Facilitates quick links for adding your upcoming Guild Events to your Google or Outlook calendar.
+
 #### `/ask`
 ChatGPT model `3.5-turbo` interaction 
 
