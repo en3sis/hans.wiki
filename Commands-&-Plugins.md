@@ -54,7 +54,7 @@ You can manage all plugins using the /plugins command. This command provides man
 #### `/moderation`
 - **purge {n}** : Purge an `n` amount of messages, max 100 and not older than 15 days (Discord API limit) 
 
-
+---
 ### 🎲 Fun & Random
 ####  `/mock`
 Moks a given text, converting it to the famous Sponge-Bob meme format.  
