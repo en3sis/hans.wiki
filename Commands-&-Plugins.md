@@ -6,27 +6,17 @@ Legend:
 ## Plugins
 By default, plugins are enabled for the owner with admin privileges. However, you can allow other roles, such as Moderators, to use them by going to `Server Settings -> Integrations -> Hans` and, selecting the specific command you want to change.
 
-You can manage all plugins using the /plugins command. This command provides many subcommands, including enabling/disabling specific plugins for your server.
-
-### List of available plugins:
-
-| Name                | Category      | Description                                                                                   |
-|---------------------|---------------|-----------------------------------------------------------------------------------------------|
-| serverMembersActivity | server        | Notifies to a specific channel when a new member joins/leaves the server.                    |
-| serverMessagesLogs   | moderation    | Logs messages those are deleted or edited into a specific channel.                           |
-| removeLinks          | moderation    | Removes any links posted in a channel, with the option to allow specific roles or links to be posted. |
-| chatGtp              | productivity  | Enables a conversation with ChatGPT, an AI chatbot.                                          |
-| threads              | server        | Allows for the automatic creation of threads in a specific channel.                           |
+You can manage all plugins using the `/plugins` command. This command provides many subcommands, including enabling/disabling specific plugins for your server.
 
 
-### /plugin toggle
+### /plugins toggle
 > 🗒️ This will enable/disable the plugin for your server.   
 
 💬 Arguments:
 -  `plugin_name` -> The name of the plugin.
 -  `plugin_toggle` -> True for enable, False to disable.
 
-### /plugin threads
+### /plugins threads
 
 💬 Arguments:
 -  `thread_channel` -> Select the channel you want to act as automatic threads.
@@ -35,17 +25,18 @@ You can manage all plugins using the /plugins command. This command provides man
 -  `thread_automessage` -> Optional, it will send an auto-response.
 
 
-### /plugin server_activity
+### /plugins server_activity
 💬 Arguments:
 -  `server_activity_channel` -> Select the channel where you want the notification of members joining/leaving the server.
 
-### /plugin verify
+### /plugins verify
 > 🗒️ A message with the button will be sent in the channel from where the /plugin verify command is run. This is the button the user has to click for verification.
+
 💬 Arguments:
 -  `role` -> Select the role to assign to the user once his captcha challenge is completed.
 
 
-### /plugin chatgpt
+### /plugins chatgpt
 > 🗒️  The `/ask` is limited to 100 commands per day, per guild, and resets at 00:00. You can set up your own key/organization and use it inside your server.  
 
 💬 Arguments:
