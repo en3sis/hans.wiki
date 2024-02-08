@@ -30,7 +30,7 @@ You can manage all plugins using the `/plugins` command. This command provides m
 -  `server_activity_channel` -> Select the channel where you want the notification of members joining/leaving the server.
 
 ### /plugins verify
-> 🗒️ A message with the button will be sent in the channel from where the /plugin verify command is run. This is the button the user has to click for verification.
+> 🗒️ A message with the button will be sent in the channel from where the /plugin verify command is run. This is the button the user has to click for verification.  
 
 💬 Arguments:
 -  `role` -> Select the role to assign to the user once his captcha challenge is completed.
