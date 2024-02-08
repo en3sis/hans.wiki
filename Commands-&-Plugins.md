@@ -39,6 +39,11 @@ You can manage all plugins using the /plugins command. This command provides man
 💬 Arguments:
 -  `server_activity_channel` -> Select the channel where you want the notification of members joining/leaving the server.
 
+### /plugin verify
+> 🗒️ A message with the button will be sent in the channel from where the /plugin verify command is run. This is the button the user has to click for verification.
+💬 Arguments:
+-  `role` -> Select the role to assign to the user once his captcha challenge is completed.
+
 
 ### /plugin chatgpt
 > 🗒️  The `/ask` is limited to 100 commands per day, per guild, and resets at 00:00. You can set up your own key/organization and use it inside your server.  
