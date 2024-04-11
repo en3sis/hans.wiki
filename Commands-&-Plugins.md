@@ -78,7 +78,7 @@ Facilitates international coordination on your Discord server. By setting and co
 Facilitates quick links for adding your upcoming Guild Events to your Google or Outlook calendar.
 
 #### `/ask`
-ChatGPT model `3.5-turbo` interaction 
+ChatGPT latest model interaction.
 
 
 ---
