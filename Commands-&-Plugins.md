@@ -43,6 +43,14 @@ You can manage all plugins using the `/plugins` command. This command provides m
 -  `api_key` -> Your OpenAI API Key | 🔒 
 -  `api_key` -> Your OpenAI Organization ID | 🔒 
 
+### /plugins standup
+> 🗒️  Allows setting a specific `hour` where a message of a reminder will be posted from Monday to Friday in a specific `#channel` and mentioning a specific `@role`. An automatic thread will be attached to the reminder message where users can fill out the information.
+
+💬 Arguments:
+-  `channel` -> Channel where the message will be posted.
+-  `hour` -> Time in a 24h format, ex: 11 or 14
+-  `message` -> A custom message that will be posted as thread title **(optional)**
+-  `role` -> Role to be mentioned **(optional)**
 
 ## Commands
 
