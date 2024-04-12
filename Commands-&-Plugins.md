@@ -11,6 +11,11 @@ You can manage all plugins using the `/plugins` command. This command provides m
 
 ### /plugins toggle
 > 🗒️ This will enable/disable the plugin for your server.   
+<details>
+  <summary>🏞️ Screenshots </summary>
+  Hello
+</details>
+
 
 💬 Arguments:
 -  `plugin_name` -> The name of the plugin.
